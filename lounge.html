@@ -324,9 +324,9 @@ const smokeTex=canvasTex(256,256,(g)=>{
     gr.addColorStop(0,'rgba(220,215,205,.16)');gr.addColorStop(1,'rgba(220,215,205,0)');
     g.fillStyle=gr;g.beginPath();g.arc(x,y,r,0,7);g.fill();}});
 const smokes=[];
-for(let i=0;i<26;i++){const s=new THREE.Sprite(new THREE.SpriteMaterial({map:smokeTex,transparent:true,depthWrite:false,opacity:rnd(0.55,0.95)}));
-  s.position.set(rnd(-6,6),rnd(1.7,4.5),rnd(-4.2,3));
-  const sc=rnd(2.6,5);s.scale.set(sc,sc*0.55,1);scene.add(s);smokes.push(s);}
+for(let i=0;i<8;i++){const s=new THREE.Sprite(new THREE.SpriteMaterial({map:smokeTex,transparent:true,depthWrite:false,opacity:rnd(0.16,0.32)}));
+  s.position.set(rnd(-5.5,5.5),rnd(2.9,4.6),rnd(-4,2));
+  const sc=rnd(2.2,3.6);s.scale.set(sc,sc*0.55,1);scene.add(s);smokes.push(s);}
 
 // ---------- the dolls ----------
 const HEROES=[
