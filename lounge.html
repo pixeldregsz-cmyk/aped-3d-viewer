@@ -20,7 +20,7 @@
 <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}</script>
 </head><body>
 <canvas id="c"></canvas>
-<div id="hud"><h1>THE ApEd LOUNGE</h1><p>Tap an ape, drag him where he belongs. Drag empty space to look around.</p></div>
+<div id="hud"><h1>THE ApEd LOUNGE</h1><p>Tap an ape, drag them where they belong. Drag empty space to look around.</p></div>
 <div id="panel">
   <div class="row" id="apes"></div>
   <div class="row">
@@ -190,7 +190,7 @@ ring.rotation.x=-Math.PI/2;ring.position.y=0.035;ring.visible=false;scene.add(ri
 function select(a){selected=a;ring.visible=!!a;
   [...apeBtns.children].forEach(b=>b.classList.toggle('on',a&&b.dataset.id===a.id));
   if(a){document.getElementById('lift').value=a.lift;document.getElementById('size').value=a.size;
-    statusEl.textContent=`${a.name} selected — drag him, turn him, lift him onto furniture.`;}}
+    statusEl.textContent=`${a.name} selected — drag, turn, lift onto furniture.`;}}
 HEROES.forEach(h=>{
   const b=document.createElement('button');b.textContent=h.name;b.dataset.id=h.id;
   b.onclick=()=>{const a=apes.find(x=>x.id===h.id);if(a)select(a);};apeBtns.appendChild(b);
