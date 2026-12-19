@@ -330,6 +330,7 @@ for(let i=0;i<8;i++){const s=new THREE.Sprite(new THREE.SpriteMaterial({map:smok
 
 // ---------- the dolls ----------
 const HEROES=[
+  {id:'ballast',name:'BALLAST #89',file:'ballast.glb?v=12',pos:[2.4,0,-1.2],rot:-0.3},
   {id:'tombstone',name:'TOMBSTONE #32',file:'tombstone.glb?v=11',pos:[0.55,0,-1.9],rot:0.2},
   {id:'fuse',name:'FUSE #23',file:'fuse.glb?v=10',pos:[-1.35,0,0.55],rot:0.55},
   {id:'iron',name:'IRON LUNG #6',file:'iron-lung.glb?v=9',pos:[-3.9,0,-1.35],rot:-0.9},
@@ -359,8 +360,8 @@ HEROES.forEach(h=>{
     group.traverse(o=>o.userData.ape=a);
     apes.push(a);loaded++;
     statusEl.textContent=loaded<HEROES.length?`Loading the heroes… ${loaded}/${HEROES.length}`
-      :'All three heroes are in the lounge. BALLAST and THE HOUSE join when they are built.';
-    if(h.id==='tombstone')select(a);
+      :'All four heroes are in the lounge. THE HOUSE joins when she is built.';
+    if(h.id==='ballast')select(a);
     restore();
   },undefined,err=>{statusEl.textContent=`Could not load ${h.name}.`;console.error(err);});
 });
